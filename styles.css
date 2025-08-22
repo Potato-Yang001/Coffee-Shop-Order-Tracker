@@ -1,0 +1,35 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 50vh;
+  background-color: #f6ebcf;
+}
+#orderApp {
+  width: 320px;
+  margin: 30px auto;
+  padding: 15px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  font-family: sans-serif;
+}
+input {
+  display: block;
+  width: 85%;
+  padding: 6px;
+  margin-bottom: 10px;
+}
+button {
+  padding: 8px 12px;
+  background: #7b4d1f;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.logo {
+  display: block;
+  max-width: 200px;
+  height: auto;
+  margin: 20px auto;
+}
